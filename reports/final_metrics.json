@@ -1,0 +1,135 @@
+{
+ "C": 0.46415888336127775,
+ "low": 0.26,
+ "high": 0.76,
+ "dev_calibration_slope": 1.0193021650937886,
+ "dev_calibration_intercept": -0.005114557365982059,
+ "train_auc": 0.8860386879730867,
+ "dev_out_of_fold": {
+  "patients": 734,
+  "auc": 0.8762916015859666,
+  "brier": 0.1404036990087017,
+  "accuracy": 0.7888283378746594,
+  "sensitivity": 0.8300492610837439,
+  "specificity": 0.7378048780487805,
+  "tn": 242,
+  "fp": 86,
+  "fn": 69,
+  "tp": 337,
+  "answered": 0.6348773841961853,
+  "accuracy_when_answered": 0.8991416309012875,
+  "unlikely_n": 196,
+  "unlikely_diseased": 20,
+  "likely_n": 270,
+  "likely_healthy": 27,
+  "mean_predicted": 0.553407783765289,
+  "actual_rate": 0.553133514986376
+ },
+ "test": {
+  "patients": 184,
+  "auc": 0.8758967001434721,
+  "brier": 0.13920791736118635,
+  "accuracy": 0.8097826086956522,
+  "sensitivity": 0.8529411764705882,
+  "specificity": 0.7560975609756098,
+  "tn": 62,
+  "fp": 20,
+  "fn": 15,
+  "tp": 87,
+  "answered": 0.6739130434782609,
+  "accuracy_when_answered": 0.8951612903225806,
+  "unlikely_n": 52,
+  "unlikely_diseased": 4,
+  "likely_n": 72,
+  "likely_healthy": 9,
+  "mean_predicted": 0.551799531116774,
+  "actual_rate": 0.5543478260869565
+ },
+ "test_ci95": {
+  "auc": [
+   0.8224713479255379,
+   0.9223250231048395
+  ],
+  "accuracy": [
+   0.75,
+   0.8641304347826086
+  ],
+  "sensitivity": [
+   0.7802142857142857,
+   0.9166666666666666
+  ],
+  "specificity": [
+   0.6624959415584415,
+   0.8441558441558441
+  ],
+  "accuracy_when_answered": [
+   0.8371807091117042,
+   0.9453125
+  ]
+ },
+ "test_groups": {
+  "site=cleveland": {
+   "patients": 61,
+   "diseased": 28,
+   "accuracy": 0.9016393442622951,
+   "auc": 0.961038961038961
+  },
+  "site=hungarian": {
+   "patients": 58,
+   "diseased": 21,
+   "accuracy": 0.7758620689655172,
+   "auc": 0.8391248391248392
+  },
+  "site=switzerland": {
+   "patients": 25,
+   "diseased": 23,
+   "accuracy": 0.72,
+   "auc": 0.7608695652173914
+  },
+  "site=va": {
+   "patients": 40,
+   "diseased": 30,
+   "accuracy": 0.775,
+   "auc": 0.7366666666666666
+  },
+  "sex=0.0": {
+   "patients": 42,
+   "diseased": 13,
+   "accuracy": 0.8095238095238095,
+   "auc": 0.8408488063660478
+  },
+  "sex=1.0": {
+   "patients": 142,
+   "diseased": 89,
+   "accuracy": 0.8098591549295775,
+   "auc": 0.8653805384778461
+  }
+ },
+ "test_calibration": [
+  {
+   "predicted": 0.079,
+   "actual": 0.108,
+   "n": 37
+  },
+  {
+   "predicted": 0.288,
+   "actual": 0.27,
+   "n": 37
+  },
+  {
+   "predicted": 0.609,
+   "actual": 0.639,
+   "n": 36
+  },
+  {
+   "predicted": 0.836,
+   "actual": 0.811,
+   "n": 37
+  },
+  {
+   "predicted": 0.949,
+   "actual": 0.946,
+   "n": 37
+  }
+ ]
+}

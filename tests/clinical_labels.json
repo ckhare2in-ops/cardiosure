@@ -1,0 +1,295 @@
+{
+ "note": "Correct values for sample reports from MTSamples, by row number in mtsamples.csv. Labelled by reading each report. The report text is not included. 'unclear' lists fields the report hints at but does not settle; they are not scored.",
+ "tuning": {
+  "1521": {
+   "values": {
+    "trestbps": 120,
+    "thalach": 178,
+    "exang": 1,
+    "oldpeak": 0,
+    "restecg": 0
+   },
+   "unclear": [
+    "cp"
+   ]
+  },
+  "1549": {
+   "values": {
+    "age": 41,
+    "sex": 1,
+    "trestbps": 130,
+    "thalach": 123,
+    "exang": 0,
+    "oldpeak": 0
+   },
+   "unclear": [
+    "restecg",
+    "thal"
+   ]
+  },
+  "1554": {
+   "values": {
+    "age": 64,
+    "sex": 1,
+    "trestbps": 126,
+    "thalach": 173,
+    "oldpeak": 2
+   },
+   "unclear": [
+    "thal"
+   ]
+  },
+  "1612": {
+   "values": {
+    "trestbps": 143
+   },
+   "unclear": [
+    "restecg",
+    "thal"
+   ]
+  },
+  "1614": {
+   "values": {
+    "trestbps": 141
+   },
+   "unclear": [
+    "restecg",
+    "thal"
+   ]
+  },
+  "1665": {
+   "values": {
+    "trestbps": 88
+   },
+   "unclear": [
+    "sex",
+    "restecg",
+    "thal"
+   ]
+  },
+  "1734": {
+   "values": {
+    "age": 72,
+    "sex": 0,
+    "thalach": 137,
+    "exang": 0
+   },
+   "unclear": [
+    "oldpeak",
+    "thal"
+   ]
+  },
+  "3076": {
+   "values": {
+    "age": 67,
+    "sex": 1,
+    "cp": 4,
+    "trestbps": 140,
+    "fbs": 1,
+    "restecg": 0
+   },
+   "unclear": []
+  },
+  "4616": {
+   "values": {
+    "thalach": 146,
+    "exang": 0,
+    "oldpeak": 0
+   },
+   "unclear": []
+  },
+  "4802": {
+   "values": {
+    "age": 69,
+    "sex": 1,
+    "trestbps": 120,
+    "thalach": 129,
+    "exang": 0,
+    "oldpeak": 0,
+    "restecg": 0
+   },
+   "unclear": [
+    "cp"
+   ]
+  },
+  "4805": {
+   "values": {
+    "age": 82,
+    "sex": 1,
+    "trestbps": 112,
+    "thalach": 100,
+    "exang": 0,
+    "oldpeak": 0
+   },
+   "unclear": [
+    "restecg"
+   ]
+  },
+  "4810": {
+   "values": {
+    "trestbps": 152,
+    "exang": 0
+   },
+   "unclear": [
+    "sex",
+    "oldpeak",
+    "restecg"
+   ]
+  }
+ },
+ "fresh": {
+  "1732": {
+   "values": {
+    "trestbps": 160
+   },
+   "unclear": [
+    "sex",
+    "restecg",
+    "thal"
+   ]
+  },
+  "1615": {
+   "values": {
+    "trestbps": 149,
+    "restecg": 2
+   },
+   "unclear": [
+    "cp",
+    "thal"
+   ]
+  },
+  "1524": {
+   "values": {
+    "trestbps": 130
+   },
+   "unclear": [
+    "restecg",
+    "thal"
+   ]
+  },
+  "1534": {
+   "values": {
+    "trestbps": 150,
+    "thalach": 138,
+    "exang": 0
+   },
+   "unclear": [
+    "sex",
+    "oldpeak",
+    "restecg",
+    "thal"
+   ]
+  },
+  "4803": {
+   "values": {
+    "trestbps": 124,
+    "thalach": 152,
+    "exang": 0,
+    "oldpeak": 0
+   },
+   "unclear": [
+    "sex"
+   ]
+  },
+  "3371": {
+   "values": {
+    "age": 75,
+    "sex": 0,
+    "cp": 4,
+    "trestbps": 146
+   },
+   "unclear": [
+    "restecg"
+   ]
+  },
+  "2481": {
+   "values": {},
+   "unclear": [
+    "sex"
+   ]
+  },
+  "3809": {
+   "values": {
+    "age": 75,
+    "sex": 0,
+    "cp": 4,
+    "trestbps": 172
+   },
+   "unclear": [
+    "restecg"
+   ]
+  },
+  "3384": {
+   "values": {},
+   "unclear": [
+    "cp"
+   ]
+  },
+  "2483": {
+   "values": {
+    "age": 79,
+    "sex": 1,
+    "cp": 4
+   },
+   "unclear": []
+  },
+  "3430": {
+   "values": {
+    "age": 37,
+    "sex": 1,
+    "trestbps": 112
+   },
+   "unclear": [
+    "cp",
+    "restecg"
+   ]
+  },
+  "3429": {
+   "values": {
+    "age": 69,
+    "sex": 1,
+    "trestbps": 158
+   },
+   "unclear": [
+    "cp",
+    "restecg"
+   ]
+  },
+  "2359": {
+   "values": {
+    "age": 56,
+    "sex": 0,
+    "cp": 4,
+    "trestbps": 122
+   },
+   "unclear": []
+  },
+  "3420": {
+   "values": {
+    "age": 74,
+    "sex": 0,
+    "cp": 4,
+    "trestbps": 182
+   },
+   "unclear": []
+  },
+  "1382": {
+   "values": {
+    "age": 78,
+    "sex": 1,
+    "cp": 4,
+    "trestbps": 150
+   },
+   "unclear": []
+  },
+  "3790": {
+   "values": {
+    "age": 55,
+    "sex": 0,
+    "cp": 4,
+    "trestbps": 140
+   },
+   "unclear": []
+  }
+ }
+}

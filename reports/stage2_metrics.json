@@ -1,0 +1,109 @@
+{
+ "cleveland_cv": {
+  "patients": 240,
+  "stage 1 only": {
+   "auc": 0.8576093659426992,
+   "brier": 0.1534876712405925
+  },
+  "ca": {
+   "auc": 0.8804914838248172,
+   "brier": 0.13979928130752545
+  },
+  "thal": {
+   "auc": 0.8785266585266585,
+   "brier": 0.14220969043569773
+  },
+  "ca+thal": {
+   "auc": 0.9013035729702397,
+   "brier": 0.1265943775700339
+  }
+ },
+ "thal_at_other_hospitals": {
+  "patients": 104,
+  "stage1_auc": 0.7969018932874354,
+  "stage2_auc": 0.793459552495697,
+  "stage1_brier": 0.13883419628837698,
+  "stage2_brier": 0.15233653651736725
+ },
+ "flow_cv": {
+  "stage1": {
+   "patients": 720,
+   "answered": 0.6013888888888889,
+   "accuracy_when_answered": 0.8868360277136259,
+   "correct": 384,
+   "answered_n": 433,
+   "mean_tests": 7.0,
+   "mean_scans": 0.0,
+   "called_unlikely": 233,
+   "unlikely_diseased": 25
+  },
+  "two_stage": {
+   "patients": 720,
+   "answered": 0.6722222222222223,
+   "accuracy_when_answered": 0.878099173553719,
+   "correct": 425,
+   "answered_n": 484,
+   "mean_tests": 7.7972222222222225,
+   "mean_scans": 0.7972222222222223,
+   "called_unlikely": 248,
+   "unlikely_diseased": 30
+  },
+  "suggested": {
+   "patients": 720,
+   "answered": 0.7194444444444444,
+   "accuracy_when_answered": 0.8687258687258688,
+   "correct": 450,
+   "answered_n": 518,
+   "mean_tests": 5.275,
+   "mean_scans": 0.2111111111111111,
+   "called_unlikely": 277,
+   "unlikely_diseased": 35
+  },
+  "random": {
+   "patients": 720,
+   "answered": 0.7055555555555556,
+   "accuracy_when_answered": 0.8720472440944882,
+   "correct": 443,
+   "answered_n": 508,
+   "mean_tests": 6.5055555555555555,
+   "mean_scans": 0.6847222222222222,
+   "called_unlikely": 262,
+   "unlikely_diseased": 32
+  }
+ },
+ "locked_test": {
+  "stage1": {
+   "patients": 57,
+   "answered": 0.5614035087719298,
+   "accuracy_when_answered": 0.96875,
+   "correct": 31,
+   "answered_n": 32,
+   "mean_tests": 7.0,
+   "mean_scans": 0.0,
+   "called_unlikely": 15,
+   "unlikely_diseased": 0
+  },
+  "two_stage": {
+   "patients": 57,
+   "answered": 0.7017543859649122,
+   "accuracy_when_answered": 0.95,
+   "correct": 38,
+   "answered_n": 40,
+   "mean_tests": 7.87719298245614,
+   "mean_scans": 0.8771929824561403,
+   "called_unlikely": 16,
+   "unlikely_diseased": 0
+  },
+  "suggested": {
+   "patients": 57,
+   "answered": 0.7368421052631579,
+   "accuracy_when_answered": 0.9523809523809523,
+   "correct": 40,
+   "answered_n": 42,
+   "mean_tests": 5.245614035087719,
+   "mean_scans": 0.22807017543859648,
+   "called_unlikely": 20,
+   "unlikely_diseased": 0
+  }
+ }
+}

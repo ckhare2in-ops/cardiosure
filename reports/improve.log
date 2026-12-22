@@ -1,0 +1,8 @@
+{'experiment': 'chosen: logistic, 11 inputs', 'patients': 734, 'cv_auc': np.float64(0.8757), 'se': np.float64(0.0058), 'new_hospital_auc': np.float64(0.8135)}
+{'experiment': '+ pairwise interactions', 'patients': 734, 'cv_auc': np.float64(0.8528), 'se': np.float64(0.0063), 'new_hospital_auc': np.float64(0.7829)}
+{'experiment': 'ensemble: logistic + xgboost + svm', 'patients': 734, 'cv_auc': np.float64(0.8782), 'se': np.float64(0.0057), 'new_hospital_auc': np.float64(0.811)}
+{'experiment': '+ slope, ca, thal (filled in)', 'patients': 734, 'cv_auc': np.float64(0.883), 'se': np.float64(0.0057), 'new_hospital_auc': np.float64(0.8199)}
+{'experiment': 'TRAP: chol=0 kept + missing flags, xgboost', 'patients': 734, 'cv_auc': np.float64(0.8902), 'se': np.float64(0.0051), 'new_hospital_auc': np.float64(0.7998)}
+{'experiment': 'same xgboost, cleaned data', 'patients': 734, 'cv_auc': np.float64(0.8778), 'se': np.float64(0.0057), 'new_hospital_auc': np.float64(0.8063)}
+{'experiment': 'Cleveland only, 11 inputs', 'patients': 242, 'cv_auc': np.float64(0.8455), 'se': np.float64(0.0084)}
+{'experiment': 'Cleveland only, + scan results (ca, thal, slope)', 'patients': 242, 'cv_auc': np.float64(0.9003), 'se': np.float64(0.0069)}

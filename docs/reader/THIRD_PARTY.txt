@@ -1,0 +1,8 @@
+Third-party files in this folder, all under the Apache License 2.0 (see LICENSE.txt):
+
+tesseract.min.js, tesseract-worker.min.js: Tesseract.js 5.1.1
+tesseract-core-*.wasm.js: tesseract.js-core 5.1.1
+eng.json: English language data for Tesseract, repackaged as base64
+pdf.min.js, pdf.worker.min.js: PDF.js 3.11.174
+
+reader.js belongs to this project.
