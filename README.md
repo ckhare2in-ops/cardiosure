@@ -5,7 +5,7 @@ confirmed by angiography) from 10 routine clinical inputs. It gives a calibrated
 it, and when the evidence is unclear it suggests the most useful next test or refers the patient to a
 doctor instead of guessing.
 
-**[Try the live demo](https://ckhare2in-ops.github.io/cardiosure/)**. Research and portfolio project, not a medical device.
+**[Try the live demo](https://ckhare2in-ops.github.io/cardiosure/docs/)**. Research and portfolio project, not a medical device.
 
 ![CardioSure showing a probability of heart disease](docs/screenshot.png)
 
